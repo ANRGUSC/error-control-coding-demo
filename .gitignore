@@ -22,3 +22,35 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Deployment
+.vercel
+
+# Environment variables (never commit these)
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+*secret*
+*.credentials
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+.cache
