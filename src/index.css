@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 1024px;
+  min-height: 100vh;
+  background-color: #0f172a; /* slate-900 */
+  color: #e2e8f0; /* slate-200 */
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b; /* slate-800 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569; /* slate-600 */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b; /* slate-500 */
+}
+
+/* KaTeX styling overrides for dark theme */
+.katex {
+  font-size: 1.1em;
+}
+
+.katex-display {
+  margin: 1em 0;
+}
+
+/* Canvas styling */
+canvas {
+  display: block;
+}
+
+/* Bit button styling - using plain CSS */
+.bit-button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  font-family: monospace;
+  font-size: 1.125rem;
+  font-weight: 700;
+  transition: all 0.2s;
+  border-width: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bit-button-data {
+  background-color: #334155;
+  border-color: #22d3ee;
+  color: #22d3ee;
+}
+
+.bit-button-data:hover {
+  background-color: #475569;
+}
+
+.bit-button-parity {
+  background-color: #334155;
+  border-color: #fb923c;
+  color: #fb923c;
+}
+
+.bit-button-parity:hover {
+  background-color: #475569;
+}
+
+.bit-button-error {
+  background-color: #7f1d1d;
+  border-color: #ef4444;
+  color: #f87171;
+}
+
+.bit-button-clickable {
+  cursor: pointer;
+}
+
+.bit-button-clickable:hover {
+  transform: scale(1.05);
+}
+
+/* Panel styling */
+.panel {
+  background-color: #1e293b;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #334155;
+}
+
+.panel-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #22d3ee;
+  margin-bottom: 0.75rem;
+}
+
+/* Matrix display */
+.matrix-bracket {
+  color: #94a3b8;
+}
+
+.matrix-cell {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: monospace;
+  font-size: 0.875rem;
+}
+
+/* Tab styling */
+.tab {
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.tab-active {
+  background-color: #1e293b;
+  color: #22d3ee;
+  border-top: 2px solid #22d3ee;
+  border-left: 1px solid #334155;
+  border-right: 1px solid #334155;
+}
+
+.tab-inactive {
+  background-color: #0f172a;
+  color: #94a3b8;
+  border-bottom: 2px solid #334155;
+}
+
+.tab-inactive:hover {
+  color: #cbd5e1;
+}
+
+/* Animation for highlighting */
+@keyframes pulse-highlight {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.highlight-pulse {
+  animation: pulse-highlight 0.5s ease-in-out 3;
+}
+
+/* Trellis diagram specific */
+.trellis-node {
+  fill: #334155;
+  stroke: #22d3ee;
+  stroke-width: 2;
+}
+
+.trellis-node-active {
+  fill: #164e63;
+  stroke: #22d3ee;
+  stroke-width: 2;
+}
+
+.trellis-path-0 {
+  stroke: #22d3ee;
+}
+
+.trellis-path-1 {
+  stroke: #fb923c;
+  stroke-dasharray: 5, 5;
+}
+
+.trellis-survivor {
+  stroke: #4ade80;
+  stroke-width: 3;
+}
